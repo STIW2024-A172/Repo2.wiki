@@ -54,6 +54,6 @@ iii.	Provides information about SafetyWare products
 
 i.	http://ehs.safetyware.com.my/about.php   
 ii.	http://safetyware.com   
-iii.	http://safetyware.com/wp-content/uploads/2018/01/Safetyware-Updates-Jan-Mar-2018.pdf
+
 
 
