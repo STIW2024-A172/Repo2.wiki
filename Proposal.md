@@ -6,15 +6,13 @@ This project is to create mobile application about Safetyware. There are four co
 2-	**Problem statements**
 
 i.	Difficult for users to search all the information about safetyware.  
-ii.	Users need to find their product on the website.  
-iii.	Users cannot buy their product on the website.  
+ii.	Only have website to promote their product.  
 
 3-	**Objective**
 
 SafetyWare (SHEQ) proposed to build a mobile application for Android Device. This app is built to:  
 i.	Give information about Safetyware EHS Consultancy Sdn. Bhd.  
-ii.	Increase awareness of safety  
-iii.	Provides information about SafetyWare products  
+ii.	To develop mobile apps about Safetyware.   
 
 4-	**Functional requirements**
 
