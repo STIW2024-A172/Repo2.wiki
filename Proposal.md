@@ -6,7 +6,7 @@ This project is to create mobile application about Safetyware. There are four co
 2-	**Problem statements**
 
 i.	Difficult for users to search all the information about safetyware.  
-ii.	Only have website to promote their product.  
+ii.	Safetyware only have website to promote their product.  
 
 3-	**Objective**
 
