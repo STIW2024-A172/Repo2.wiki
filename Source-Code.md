@@ -1,5 +1,6 @@
 **incidents-add.html**
 
+````
 <ion-header>
   <ion-navbar>
     <button ion-button menuToggle>
@@ -60,9 +61,10 @@
   </form>
 
 </ion-content>
+````
 
 **incidents.add.ts**
-
+````
 import { Component } from '@angular/core';
 import { NavController, NavParams, AlertController } from 'ionic-angular';
 
@@ -160,10 +162,10 @@ export class IncidentsAddPage {
       alert.present();
     }
   }
-
+````
 
 **incidents-chart.html**
-
+````
 <ion-header>
 
   <ion-navbar>
@@ -223,10 +225,10 @@ export class IncidentsAddPage {
   </ion-card>
 
 </ion-content>
-
+````
 
 **incidents-chart.ts**
-
+````
 import { Component, ViewChild } from '@angular/core';
 import { NavController, NavParams } from 'ionic-angular';
 import chartJs from 'chart.js';
@@ -490,9 +492,10 @@ export class IncidentsChartPage {
     return this.getChart(this.lineCanvas.nativeElement, 'line', data, options);
   }
 }
+````
 
 **incidents-report.html**
-
+````
 <ion-header>
   <ion-navbar>
     <button ion-button menuToggle>
@@ -623,10 +626,10 @@ export class IncidentsChartPage {
       </div>
   
 </ion-content>
-
+````
 
 **incidents-report.ts**
-
+````
 import { Component } from '@angular/core';
 import { NavController, NavParams, AlertController } from 'ionic-angular';
 
@@ -761,3 +764,4 @@ export class IncidentsReportPage {
     });
   }
 }
+````
