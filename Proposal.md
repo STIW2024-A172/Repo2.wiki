@@ -17,7 +17,7 @@ ii.	To develop mobile apps about Incident Management.
 4-	**Functional requirements**
 
 
-	**Add incident	**
+	**Add incident**
 * 4.1.	User can add incident that happened, together with the incident type, incident title, incident date, incident time, and location of the incidents.
 * 4.2.	User can submit the new incident to the higher management team.
 
