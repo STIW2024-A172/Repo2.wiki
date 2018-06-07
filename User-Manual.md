@@ -3,6 +3,7 @@ _Click on the link to view image_
 ### **Side menu**
 
 [Side menu](https://drive.google.com/open?id=1DkoJ2AvGRyaC2ZsfSzTwUF7NZkunVWey)
+* 1. Click on the menu to go to the next page.
 
 ### **Add incident**
 
