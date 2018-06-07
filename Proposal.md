@@ -5,7 +5,7 @@ This project is to create mobile application about Safetyware. There are four co
 
 2-	**Problem statements**
 
-i.	Difficult for employee to report any incident happened. 
+i.	Difficult for employee to report any incident happened.  
 ii.	Incident Management only available on web. 
 
 3-	**Objective**
