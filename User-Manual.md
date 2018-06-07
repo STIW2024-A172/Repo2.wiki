@@ -21,7 +21,7 @@ _Click on the link to view image_
 * 1. Click on the incident reported to view the descriptions of the report.
 * 2. Click on "_Approve_" button to approve the report.
 * 3. Click on "_Reject_" button to reject the report.
-* 4. Click on "_Edit_" button to editthe report.
+* 4. Click on "_Edit_" button to edit the report.
 
 ### **Incident chart**
 
